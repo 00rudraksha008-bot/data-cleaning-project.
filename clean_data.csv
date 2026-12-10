@@ -1,0 +1,19 @@
+customer_id,name,city,phone,signup_date,email,amount
+101,Ravi Kumar,Hyderabad,9876543210,2024-01-15,ravi.kumar@gmail.com,1500.0
+102,Sneha Reddy,Hyderabad,9876543211,2024-02-15,sneha.reddy@yahoo.com,2200.0
+103,Anil Sharma,Hyderabad,9876543212,2024-03-03,anil.sharma@gmail.com,
+104,Priya Nair,Vijayawada,9876543213,2024-04-10,,1800.0
+105,Kiran Rao,Vijayawada,9876543214,2024-05-10,kiran.rao@gmail.com,3000.0
+106,Unknown,Guntur,9876543215,2024-06-01,,2500.0
+107,Meena Iyer,Guntur,9876543216,,meena.iyer@outlook.com,1200.0
+108,Suresh Babu,Visakhapatnam,9876543217,2024-07-20,suresh.babu@gmail.com,4100.0
+109,Lakshmi Devi,Visakhapatnam,9876543218,2024-08-21,lakshmi.devi@gmail.com,
+110,Rahul Verma,Hyderabad,,2024-09-05,rahul.verma@gmail.com,2750.0
+111,Divya Sai,Visakhapatnam,9876543220,2024-10-05,divya.sai@yahoo.com,1950.0
+112,Mohan Raju,Hyderabad,9876543221,2024-11-11,mohan.raju@gmail.com,
+113,Anitha K,Tirupati,9876543222,2024-12-01,,3300.0
+114,Venkat Raman,Tirupati,9876543223,2025-01-01,venkat.raman@gmail.com,2100.0
+115,Pooja Singh,Hyderabad,9876543224,2025-01-14,pooja.singh@gmail.com,
+116,Harish Chandra,Guntur,9876543225,2025-02-18,harish.chandra@gmail.com,2600.0
+117,Nisha Patel,Vijayawada,9876543226,2025-03-18,nisha.patel@gmail.com,1750.0
+118,Arjun Das,Hyderabad,9876543227,2025-04-22,arjun.das@gmail.com,5000.0
